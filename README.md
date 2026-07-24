@@ -309,6 +309,8 @@ https://github.com/Shrushti2003
 LinkedIn  
 https://www.linkedin.com/in/shrushti-swarnakar/
 
+🧩 **LeetCode**  
+https://leetcode.com/u/Shrushti2003/
 
 Portfolio  
 https://YOUR-PORTFOLIO-LINK
