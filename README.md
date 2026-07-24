@@ -14,13 +14,6 @@ A modern Netflix clone featuring secure authentication, trending movies, TV seri
 
 ---
 
-## 🌐 Live Demo
-
-🔗 **Live Website:**  
-> https://YOUR-LIVE-DEMO-LINK
-
----
-
 # 📖 About the Project
 
 This project is a full-stack Netflix-inspired web application that recreates the core experience of one of the world's most popular streaming platforms.
@@ -314,7 +307,8 @@ GitHub
 https://github.com/Shrushti2003
 
 LinkedIn  
-https://www.linkedin.com/in/YOUR-LINKEDIN
+https://www.linkedin.com/in/shrushti-swarnakar/
+
 
 Portfolio  
 https://YOUR-PORTFOLIO-LINK
