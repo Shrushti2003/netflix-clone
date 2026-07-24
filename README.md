@@ -303,17 +303,17 @@ GET /api/search
 
 **Shrushti Swarnakar**
 
-GitHub  
-https://github.com/Shrushti2003
+🌐 **Portfolio**  
+https://YOUR-PORTFOLIO-LINK
 
-LinkedIn  
+💼 **LinkedIn**  
 https://www.linkedin.com/in/shrushti-swarnakar/
+
+💻 **GitHub**  
+https://github.com/Shrushti2003
 
 🧩 **LeetCode**  
 https://leetcode.com/u/Shrushti2003/
-
-Portfolio  
-https://YOUR-PORTFOLIO-LINK
 
 ---
 
