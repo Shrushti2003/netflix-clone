@@ -93,7 +93,7 @@ Modern landing page introducing the platform and encouraging users to sign in or
 
 ## 🔐 Login
 
-![Login](./screenshots/login.png)
+![Login](./screenshots/Login.png)
 
 Secure authentication using JWT.
 
@@ -101,7 +101,7 @@ Secure authentication using JWT.
 
 ## 📝 Sign Up
 
-![Signup](./screenshots/signup.png)
+![Signup](./screenshots/sign-up.png)
 
 Create a new account to access the platform.
 
@@ -109,7 +109,7 @@ Create a new account to access the platform.
 
 ## 🎥 Movie Details
 
-![Movie Details](./screenshots/movie-details.png)
+![Movie Details](./screenshots/movies-details.png)
 
 View movie overview, rating, genres, release date, runtime, trailers, and more.
 
@@ -117,7 +117,7 @@ View movie overview, rating, genres, release date, runtime, trailers, and more.
 
 ## 👤 Cast Details
 
-![Person](./screenshots/person.png)
+![Person](./screenshots/Person.png)
 
 Explore detailed information about actors and actresses.
 
