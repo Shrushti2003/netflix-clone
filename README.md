@@ -109,7 +109,7 @@ Create a new account to access the platform.
 
 ## 🎥 Movie Details
 
-![Movie Details](./screenshots/movies-details.png)
+![Movie Details](./screenshots/movies-detail.png)
 
 View movie overview, rating, genres, release date, runtime, trailers, and more.
 
